@@ -8,9 +8,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Tao du an Android
+  steps:
+   - uses: actions/checkout@v4
+   - name: Tao du an Android
         run: |
           mkdir -p src/main/java/com/iptvpro
           cat > settings.gradle.kts <<'EOF'
